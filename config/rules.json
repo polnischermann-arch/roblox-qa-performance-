@@ -1,0 +1,25 @@
+{
+  "project_name": "Roblox Game",
+  "scan_extensions": [
+    ".lua",
+    ".luau"
+  ],
+  "excluded_directories": [
+    ".git",
+    "node_modules",
+    "Packages",
+    "build",
+    "dist"
+  ],
+  "severity_levels": [
+    "CRITICAL",
+    "HIGH",
+    "MEDIUM",
+    "LOW",
+    "INFO"
+  ],
+  "report_formats": [
+    "json",
+    "markdown"
+  ]
+}
